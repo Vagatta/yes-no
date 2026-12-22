@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "upstash-ratelimit-js": {
+      "commit": "4fcdc7236fc3ca415bcf5e6e7e7aac0623147048",
+      "computedHash": "a61d76ac23583c1a8cac126d1acbff42c602547c66071aa78f3e2a8313658099",
+      "skillPath": "skills/upstash-ratelimit-js/SKILL.md",
+      "source": "upstash/skills",
+      "sourceType": "github"
+    },
+    "upstash-redis-js": {
+      "commit": "4fcdc7236fc3ca415bcf5e6e7e7aac0623147048",
+      "computedHash": "4ecb5eb7723d3d2d7f54e66196a6db60a2ea416f8577e5a8e30bfe5a34cd444f",
+      "skillPath": "skills/upstash-redis-js/SKILL.md",
+      "source": "upstash/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

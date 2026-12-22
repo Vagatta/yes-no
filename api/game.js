@@ -1,19 +1,6 @@
 const { randomBytes, randomInt, createHash } = require('node:crypto')
 const cards = require('../cards.json')
 
-async function redis(command) {
-  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL
-  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN
-  if (!url || !token) throw new GameError('Falta conectar Upstash Redis en Vercel.')
-  const res = await fetch(url, {
-    method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(command), signal: AbortSignal.timeout(3500)
-  })
-  const data = await res.json()
-  if (!res.ok || data.error) throw new Error('Redis')
-  return data.result
-}
-
 class GameError extends Error {}
 function text(value, max) {
   if (typeof value !== 'string' || !value.trim() || value.length > max) throw new GameError('Revisa el texto.')
@@ -110,13 +97,17 @@ module.exports = async function game(req,res) {
     }
     const key = createHash('sha256').update(token).digest('hex')
     const id = `entre:${code}`
+    if (!(process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL) ||
+        !(process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN))
+      throw new GameError('Falta conectar Upstash Redis en Vercel.')
+    const { redis } = require('../lib/redis.ts')
     for (let i=0;i<4;i++) {
-      const raw = create ? null : await redis(['GET',id])
+      const raw = create ? null : await redis.get(id)
       if (!create && !raw) throw new GameError('Sala no encontrada o caducada.')
       const room = create ? {code,id:0,level:1,mode:'Progresivo',filter:'Todo',keys:[],names:[],seen:[],used:{},count:0,matches:0,ended:false} : JSON.parse(raw)
       const view = update(room,d,key,Date.now())
       const body = JSON.stringify(room)
-      if (raw === body || await redis(create ? ['SET',id,body,'EX',86400,'NX'] : ['EVAL',save,1,id,raw,body]))
+      if (raw === body || await (create ? redis.set(id,body,{ex:86400,nx:true}) : redis.eval(save,[id],[raw,body])))
         return res.json(view)
     }
     throw new GameError('La sala ha cambiado. Inténtalo otra vez.')
