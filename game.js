@@ -62,7 +62,7 @@ function favorite(i){
  if(i!==undefined) $('#saved').click()
 }
 function home(){
- main.innerHTML=`<section class="hero"><div><small>✦ &nbsp; Un juego para dos</small><h1>A media<br><em>luz</em></h1>
+ main.innerHTML=`<section class="hero"><div><h1>A media<br><em>luz</em></h1>
  <p>1.000 cartas para conocerse, reírse y descubrir si hay química.</p>
  <div class="actions"><button class="primary" onclick="setup(false)">Crear sala <i>→</i></button><button onclick="setup(true)">Unirme con código</button></div></div>
  <div class="art">${tarot(false)}${tarot(true)}</div></section>`
