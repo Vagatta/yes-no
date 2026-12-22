@@ -1,6 +1,6 @@
 # Entre nosotros · Juego para dos
 
-Un juego web privado para que dos personas se conozcan: 300 cartas repartidas en cinco niveles de intensidad, preguntas, retos y dinámicas de adivinanza. Solo para adultos (+18).
+Un juego web privado para que dos personas se conozcan: 1.000 cartas en cinco niveles, eventos, correo secreto y dinámicas de adivinanza. Solo para adultos (+18).
 
 ## Cómo funciona
 
@@ -10,6 +10,12 @@ Un juego web privado para que dos personas se conozcan: 300 cartas repartidas en
 4. En modo progresivo el nivel sube cada cinco cartas; en modo libre se puede elegir cualquier nivel y dinámica en cualquier momento.
 
 ## Desarrollo local
+
+Para la versión actual, usa Node 22+, `npm ci` y `node test-vercel.mjs --preview`.
+Abre http://127.0.0.1:8092/ en dos perfiles distintos. Las salas viven en memoria.
+Ejecuta `node test-vercel.mjs` para probar las partidas sin tocar producción.
+
+### Versión clásica PHP (300 cartas, sin eventos)
 
 Requisitos: PHP 8.2+ (XAMPP vale). No hace falta base de datos para probar: sin configurar MySQL las salas se guardan en archivos temporales.
 

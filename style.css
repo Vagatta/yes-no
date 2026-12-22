@@ -50,4 +50,13 @@ h1{font-size:clamp(56px,14vw,86px);margin:14px 0 18px}
 main{padding:18px 0 32px;grid-template-columns:100%}
 small{letter-spacing:2px}
 }
+dialog label{display:block;text-align:left;color:var(--rose);font-size:14px}
+dialog label select{color:#fff6f0;font-size:16px;margin-top:5px}
+.extras{display:flex;justify-content:space-evenly;border-block:1px solid var(--line);margin:12px 0}
+.extras button{color:var(--rose);padding:14px 6px}
+.event{color:#ffdab5;margin-bottom:16px;font:italic 26px Georgia,serif;animation:enter .8s cubic-bezier(.2,.8,.2,1)}
+.event span{display:inline-block;font-size:54px;vertical-align:middle;animation:spin 1.5s cubic-bezier(.2,.8,.2,1)}
+@keyframes spin{from{transform:rotate(-990deg)}}
+#score,#timer{display:block;color:var(--rose);font:italic 34px Georgia,serif}
+input[type=range]{accent-color:var(--rose);padding:8px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

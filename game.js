@@ -2,6 +2,9 @@ const $=s=>document.querySelector(s)
 const main=$('main'), modal=$('dialog')
 const levels=['','Rompiendo el hielo','Conociéndonos de verdad','Complicidad','Coqueteo','Sin filtros · +18']
 const kinds=['Pregunta','Elige una opción','Sí o no','¿Quién de los dos?','Completa la frase','Confiesa o reto','Personalizada']
+kinds.push('¿Lo harías conmigo?','Nunca te he dicho','Del 1 al 10','Semáforo','Yo nunca','¿Qué pasaría si…?','Dos verdades y una mentira','5 segundos')
+const modes=['Conocernos','Sin parar de reír','Primera cita','Subiendo de tono','Madrugada','Sin filtros','Caos','Exprés','Infinito']
+const frequencies=[[5,'Equilibrada · cada 5'],[3,'Intensa · cada 3'],[8,'Tranquila · cada 8'],[-1,'Impredecible · de 2 a 7'],[0,'Sin eventos']]
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
 function stars(){
@@ -60,7 +63,7 @@ function favorite(i){
 }
 function home(){
  main.innerHTML=`<section class="hero"><div><small>✦ &nbsp; Un juego para dos</small><h1>Entre<br><em>nosotros</em></h1>
- <p>300 cartas para conocerse, reírse y descubrir si hay química.</p>
+ <p>1.000 cartas para conocerse, reírse y descubrir si hay química.</p>
  <div class="actions"><button class="primary" onclick="setup(false)">Crear sala <i>→</i></button><button onclick="setup(true)">Unirme con código</button></div></div>
  <div class="art">${tarot(false)}${tarot(true)}</div></section>`
 }
@@ -76,13 +79,42 @@ function setup(join){
  }
 }
 function selectors(){
- const options=['Todo','Adivina','Rápida',0,1,2,3,4,5]
- return `<select id="level" aria-label="Modo y nivel"><option value="0">Progresivo · Desde el nivel 1</option>${levels.slice(1).map((l,i)=>`<option value="${i+1}" ${room?.mode==='Libre'&&room.level===i+1?'selected':''}>Libre · ${i+1}. ${l}</option>`).join('')}</select>
- <select id="filter" aria-label="Dinámica">${options.map(v=>`<option value="${v}" ${room?.filter===v?'selected':''}>${kinds[v]||({Todo:'Todas las dinámicas',Adivina:'Adivina mi respuesta',Rápida:'Ronda rápida'})[v]}</option>`).join('')}</select>`
+ const options=['Todo','Adivina','Rápida',0,1,2,3,4,5,7,8,9,10,11,12,13,14]
+ return `<label>Modo y nivel<select id="level" onchange="if(this.value==='Caos')$('#frequency').value=3"><option value="0">Progresivo · 5 cartas por nivel</option>${levels.slice(1).map((l,i)=>`<option value="${i+1}" ${room?.mode==='Libre'&&room.level===i+1?'selected':''}>Libre · ${i+1}. ${l}</option>`).join('')}
+ ${modes.map(m=>`<option value="${m}" ${room?.mode===m?'selected':''}>${m}${m==='Exprés'?' · 10 cartas':m==='Sin filtros'?' · +18':''}</option>`).join('')}</select></label>
+ <label>Dinámica<select id="filter">${options.map(v=>`<option value="${v}" ${room?.filter===v?'selected':''}>${kinds[v]||({Todo:'Todas las dinámicas',Adivina:'Adivina mi respuesta',Rápida:'Ronda rápida'})[v]}</option>`).join('')}</select></label>
+ <label>Sorpresas<select id="frequency">${frequencies.map(([v,label])=>`<option value="${v}" ${room?.frequency===v?'selected':''}>${label}</option>`).join('')}</select></label>`
 }
 function settings(){
- const level=Number($('#level').value),filter=$('#filter').value
- return {level,mode:level?'Libre':'Progresivo',filter:isNaN(filter)?filter:Number(filter)}
+ const choice=$('#level').value,level=Number(choice)||1,filter=$('#filter').value
+ return {level,mode:modes.includes(choice)?choice:Number(choice)?'Libre':'Progresivo',frequency:Number($('#frequency').value),filter:isNaN(filter)?filter:Number(filter)}
+}
+function letters(){
+ dialog(`<small>Solo entre vosotros</small><h2>Correo secreto</h2>${inbox(room)}
+ <textarea id="letter" maxlength="320" placeholder="Algo que quiero decirte…"></textarea>
+ <label>Entregar<select id="delay"><option value="3">Dentro de 3 cartas</option><option value="5">Dentro de 5 cartas</option><option value="level">Al cambiar de nivel</option><option value="end">Al finalizar</option></select></label>
+ <p>Al terminar se entregarán todos los mensajes pendientes.</p>
+ <button class="primary" onclick="send('letter',{value:$('#letter').value,delay:Number($('#delay').value)||$('#delay').value})">Guardar en secreto</button>`)
+}
+function inbox(r){
+ return (r.inbox||[]).map(l=>`<p><b>De ${esc(r.names[l.from])} · Carta ${l.at+1}</b><br>${esc(l.value)}</p>`).join('')
+}
+function tools(){
+ dialog(`<small>Sin penalizaciones</small><h2>Comodines</h2>
+ <button onclick="send('draw',{special:'spin'})">✦ Girar la ruleta</button>
+ <button onclick="send('draw',{special:'heat',filter:'Todo'})">Subir un nivel esta ronda</button>
+ <button onclick="send('draw',{special:'deep'})">Momento íntimo · Confesión</button>
+ ${room.answers?`<button onclick="send('more')">Quiero saber más</button>`:room.card.kind!==13&&room.solo==null?`<button onclick="send('draw',{special:'return'})">Te la devuelvo · Solo tú respondes</button>`:''}
+ <button onclick="configure();$('#custom').focus()">Pregunto yo</button><button onclick="letters()">Tengo algo que decirte</button>
+ <p>Cambiar de carta descarta las respuestas en curso.</p>`)
+}
+function chemistry(r){
+ const s=r.stats
+ if(!s) return ''
+ return `<p><b>${s.pairs?Math.round(100*s.hits/s.pairs)+' % de coincidencias':'Sin respuestas comparables aún'}</b><br>${s.hits} iguales · ${s.pairs-s.hits} diferentes<br>${s.guesses} aciertos · ${s.hearts} reacciones · ${s.events} sorpresas</p>`
+}
+function finish(){
+ dialog(`<h2>¿Cerramos la noche?</h2>${chemistry(room)}<button class="primary" onclick="send('last')">Una última pregunta secreta</button><button onclick="send('end')">Terminar ahora para ambos</button>`)
 }
 function configure(){
  dialog(`<h2>Elegir carta</h2>${selectors()}<textarea id="custom" placeholder="O escribe tu propia pregunta…" maxlength="240"></textarea><button class="primary" onclick="send('draw',{...settings(),custom:$('#custom').value})">Cambiar carta para ambos</button>`)
@@ -90,7 +122,10 @@ function configure(){
 async function send(action,data={}){
  if(busy&&['poll','typing'].includes(action)) return
  if(busy){
-  if(room) setTimeout(()=>send(action,{code:room.code,id:room.id,...data}),150)
+  if(room){
+   const pending={code:room.code,id:room.id,...data}
+   setTimeout(()=>send(action,pending),150)
+  }
   return
  }
  busy=true
@@ -107,9 +142,13 @@ async function send(action,data={}){
    return
   }
   if(!['poll','typing','react'].includes(action)||room?.id!==next.id||next.ended) modal.close()
+  const arrived=room&&next.inbox?.length>room.inbox?.length
   room=next
   history.replaceState(null,'','?sala='+room.code)
   render()
+  if(arrived) notice('Tienes correo secreto ✧')
+  else if(action==='letter') notice('Mensaje guardado')
+  else if(action==='more') notice('Petición enviada')
  }catch(err){notice('No hay conexión. Vuelve a intentarlo.');if(!room) home()}
  finally{busy=false}
 }
@@ -118,10 +157,10 @@ function panel(content){
 }
 function render(){
  const r=room,me=r.me,other=1-me,c=r.card
- const key=[r.id,r.names.length,r.sent[me],!!r.answers,r.ended].join(':')
+ const key=[r.id,r.names.length,r.sent[me],!!r.answers,r.ended,r.written,!!r.lines,r.solo].join(':')
  if(signature!==key){
   signature=key
-  if(r.ended) return panel(`<small>Fin de la partida</small><h2>${r.names.map(esc).join(' y ')}</h2><p>${r.count} cartas compartidas · ${r.matches} coincidencias</p><h2>¿Qué descubriste de mí que no esperabas?</h2><button class="primary" onclick="location.href='./'">Volver al inicio</button>`)
+  if(r.ended) return panel(`<small>Fin de la partida</small><h2>${r.names.map(esc).join(' y ')}</h2><p>${r.count} cartas compartidas</p>${chemistry(r)}${inbox(r)}<button onclick="$('#saved').click()">♡ Mis favoritas</button><button class="primary" onclick="location.href='./'">Volver al inicio</button>`)
   if(r.names.length===1) return panel(`<small>Sala privada</small><h2>Invita a tu pareja de juego</h2><h2>${r.code}</h2><input readonly aria-label="Enlace" onclick="this.select()" value="${esc(location.href)}"><button class="primary" onclick="copyLink()">Copiar enlace</button><p>Esperando a la otra persona…</p><button class="plain" onclick="send('end')">Cancelar sala</button>`)
   const guess=c.target===null?'':c.target===me?'Responde por ti':`Adivina qué diría ${esc(r.names[other])}`
   const opts=c.kind===3?r.names:c.options
@@ -130,22 +169,32 @@ function render(){
    body=r.answers.map((a,i)=>`<p><b>${esc(r.names[i])}</b> <span id="reaction${i}"></span><br>${esc(a)}</p>`).join('')
    body+=`<p>${r.match?'✦ ¡Coincidencia!': ['¿Qué te sorprendió más?','¿Hay alguna historia detrás?','¿Qué te gustaría saber ahora?'][r.count%3]}</p>
    ${['❤️','😂','😳','🔥','👀'].map(v=>`<button class="plain" onclick="send('react',{value:'${v}'})">${v}</button>`).join('')}
-   <button class="primary" onclick="send('draw')">Siguiente carta</button>`
+   <button class="primary" onclick="send('draw')">${r.final?'Ver resumen':r.mode==='Exprés'&&r.count-(r.start||0)>=10?'Última pregunta':r.remaining===0?'Descubrir sorpresa':'Siguiente carta'}</button>`
   }else if(r.sent[me]) body='<p>Respuesta guardada en secreto.</p>'
+  else if(c.kind===13) body=r.lines?r.lines.map((v,i)=>`<button onclick="send('answer',{vote:${i}})">${esc(v)}</button>`).join(''):r.written?'<p>Esperando las tres frases de tu pareja…</p>':`<p>Escribe tres frases sobre ti y marca la falsa.</p>${repeat(3,i=>`<input class="statement" maxlength="100" placeholder="Frase ${i+1}">`)}<select id="lie" aria-label="Mentira"><option value="-1">¿Cuál es mentira?</option>${repeat(3,i=>`<option value="${i}">La ${i+1}</option>`)}</select><button class="primary" onclick="send('bluff',{lines:[...document.querySelectorAll('.statement')].map(i=>i.value),lie:Number($('#lie').value)})">Enviar mis frases</button>`
+  else if(c.kind===9) body=`<strong id="score">5</strong><input type="range" aria-label="Puntuación" min="1" max="10" value="5" oninput="$('#score').textContent=this.value"><button class="primary" onclick="send('answer',{value:$('#score').textContent})">Confirmar puntuación</button>`
   else if(opts.length) body=opts.map((o,i)=>`<button data-option="${i}">${esc(o)}</button>`).join('')
   else body=`${c.dare?`<p>O acepta el reto: ${esc(c.dare)}</p><button onclick="send('answer',{value:'Me atrevo · '+room.card.dare})">Me atrevo</button>`:''}
    <textarea id="reply" maxlength="450" placeholder="Tu respuesta secreta…" oninput="typing()"></textarea>
    <button class="primary" onclick="send('answer',{value:$('#reply').value})">Enviar respuesta</button>`
-  panel(`<small>${r.level} · ${levels[r.level]}</small><p id="presence"></p>
+  panel(`${r.event||r.final?`<div class="event">${r.event==='Ruleta del destino'?'<span>✳</span>':'✦'} ${r.final?'La última carta':esc(r.event)}</div>`:''}
+   <small>${r.level} · ${levels[r.level]}</small><p id="presence"></p>
+   ${r.deadline&&!r.sent[me]?'<strong id="timer">5</strong>':''}
+   ${r.lines&&!r.sent[me]?'<p>¿Cuál es la mentira de la otra persona?</p>':''}
    <b>${guess||kinds[c.kind]}</b> <button class="plain" aria-label="Guardar favorita" onclick="favorite()">♡</button>
    <h2>${esc(c.q)}</h2>${body}
-   ${!r.answers?'<button class="plain" onclick="send(\'draw\')">Prefiero pasar</button> · <button class="plain" onclick="send(\'draw\',{filter:\'Todo\'})">Otra pregunta</button>':''}
+   ${!r.answers?'<button class="plain" onclick="send(\'draw\')">Prefiero pasar</button>':''}
+   ${r.final?'':`${!r.answers?' · <button class="plain" onclick="send(\'draw\',{filter:\'Todo\'})">Otra pregunta</button>':''}
+   <div class="extras"><button class="plain" onclick="tools()">✧ Comodines</button><button class="plain" onclick="letters()" id="mail">Correo</button></div>
+   <button class="plain" onclick="dialog('<h2>Vuestra conexión</h2>'+chemistry(room)+'<p>Solo cuentan las respuestas comparables. No mide la compatibilidad sentimental.</p>')">${r.stats?.pairs?Math.round(r.stats.hits/r.stats.pairs*100)+' % iguales':'Conexión'}${r.remaining!=null?' · '+(r.remaining?'Sorpresa en '+r.remaining:'Sorpresa lista'):''}</button>
    <button onclick="configure()">${r.mode} · Nivel y dinámica</button>
    <button class="plain" onclick="send('draw',{mode:'Libre',level:1+Math.floor(Math.random()*5),filter:'Todo'})">✦ Sorpresa · 1–5</button> ·
-   <button class="plain" onclick="if(confirm('¿Terminar para ambos?'))send('end')">Finalizar (${r.count})</button>`)
+   <button class="plain" onclick="finish()">Finalizar (${r.count})</button>`}`)
   document.querySelectorAll('[data-option]').forEach((btn,i)=>btn.onclick=()=>send('answer',{value:opts[i]}))
  }
  if($('#presence')) $('#presence').textContent=r.names[other]+' · '+(!r.online?'Sin conexión':r.answers?'En línea':r.sent[other]?'Ya respondió':r.typing?'Escribiendo…':'En línea')
+ if($('#presence')&&r.more?.includes(other)) $('#presence').textContent=r.names[other]+' quiere saber más. ¿Te apetece contarlo?'
+ if($('#mail')) $('#mail').textContent=`✉ Correo (${r.inbox?.length||0})`
  if(r.answers) r.reactions.forEach((v,i)=>$('#reaction'+(1-i)).textContent=v||'')
 }
 async function copyLink(){
@@ -156,5 +205,8 @@ function typing(){
  if(Date.now()-lastTyping>1800){lastTyping=Date.now();send('typing')}
 }
 home()
+setInterval(()=>{
+ if($('#timer')) $('#timer').textContent=Math.max(0,Math.ceil((room.deadline-Date.now())/1000))||'Sin prisa, puedes seguir'
+},250)
 if(invite) send('resume',{code:invite})
 setInterval(()=>{if(room&&!room.ended) send('poll')},1600)
