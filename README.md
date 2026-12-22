@@ -1,4 +1,4 @@
-# Entre nosotros · Juego para dos
+# A media luz · Juego para dos
 
 Un juego web privado para que dos personas se conozcan: 1.000 cartas en cinco niveles, eventos, correo secreto y dinámicas de adivinanza. Solo para adultos (+18).
 
