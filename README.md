@@ -24,7 +24,15 @@ Prueba automatizada de la lógica de salas (requiere Node.js y el servidor arran
 node test.mjs
 ```
 
-## Producción con MySQL
+## Vercel + Upstash Redis
+
+En Storage del proyecto conectar Upstash Redis al entorno Production y volver a desplegar.
+La función Node.js admite `KV_REST_API_URL` y `KV_REST_API_TOKEN`, o
+`UPSTASH_REDIS_REST_URL` y `UPSTASH_REDIS_REST_TOKEN`. No incluir valores en Git.
+Las salas caducan tras 24 horas sin escrituras. `node test-vercel.mjs` prueba la API
+con un servidor REST local simulado, no con la base de producción.
+
+## Hosting PHP con MySQL
 
 Definir estas variables de entorno en el servidor:
 

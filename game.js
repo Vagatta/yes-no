@@ -96,6 +96,10 @@ async function send(action,data={}){
  busy=true
  try{
   const res=await fetch('api.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,code:room?.code,id:room?.id,...data}),signal:AbortSignal.timeout(8000)})
+  if(!res.headers.get('content-type')?.includes('application/json')){
+   notice(`La API de salas no responde correctamente (HTTP ${res.status}). Revisa el despliegue.`)
+   return
+  }
   const next=await res.json()
   if(next.error){
    if(action==='resume'){home();if(invite) setup(true)}

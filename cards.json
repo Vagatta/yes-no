@@ -1,0 +1,2112 @@
+{
+    "1": [
+        {
+            "kind": 0,
+            "q": "¿Qué tontería te alegra el día?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué pedirías ahora mismo para cenar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué canción te sabes de memoria?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué harías con un martes libre?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué olor te lleva a tu infancia?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué película puedes ver mil veces?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué apodo tenías en el cole?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué talento absurdo tienes?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te hace llegar tarde?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué plan improvisado te salió redondo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Playa",
+                "Montaña"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Café",
+                "Té"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Karaoke",
+                "Bolos"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Pizza",
+                "Sushi"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Madrugar",
+                "Trasnochar"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Concierto",
+                "Festival"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Perros",
+                "Gatos"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Tren",
+                "Avión"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Museo",
+                "Mercadillo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Dulce",
+                "Salado"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Cantarías en público?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Has fingido entender un chiste?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta perderte por una ciudad?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Hablas con tus plantas?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te comerías una pizza con piña?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te ríes en momentos serios?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Has enviado un audio de cinco minutos?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Sabes guardar un secreto?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te apuntarías a un viaje sorpresa?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Bailas mientras cocinas?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se perdería con el GPS?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos ganaría un concurso de memes?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos pediría dos postres?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos llegaría antes a una cita?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos adoptaría un gato mañana?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos montaría una fiesta sorpresa?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se dormiría en el cine?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos haría amigos en un ascensor?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos sobreviviría sin móvil?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos olvidaría dónde aparcó?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi domingo ideal empieza con…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "No puedo salir de casa sin…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me da risa admitir que…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi nevera nunca se queda sin…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si fuera invisible hoy…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "El título de mi biografía sería…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me vuelvo fan de alguien cuando…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi peor excusa para no salir es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si abriera un bar lo llamaría…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi pequeño lujo es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué moda seguiste y ahora niegas?",
+            "options": [],
+            "dare": "Inventa un nombre artístico"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué plato se te resiste?",
+            "options": [],
+            "dare": "Vende una tostada como alta cocina"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué canción te da vergüenza cantar?",
+            "options": [],
+            "dare": "Describe un hit con emojis"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué compra absurda hiciste?",
+            "options": [],
+            "dare": "Ponle lema a tu última compra"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué miedo ridículo tienes?",
+            "options": [],
+            "dare": "Escribe como un villano de dibujos"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué serie ves a escondidas?",
+            "options": [],
+            "dare": "Resume una serie en tres palabras"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué palabra pronuncias mal?",
+            "options": [],
+            "dare": "Inventa un trabalenguas"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué manía tienes al dormir?",
+            "options": [],
+            "dare": "Bautiza tu almohada"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué mentira contabas de peque?",
+            "options": [],
+            "dare": "Crea un superpoder inútil"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué chiste malo te encanta?",
+            "options": [],
+            "dare": "Haced una batalla de chistes"
+        }
+    ],
+    "2": [
+        {
+            "kind": 0,
+            "q": "¿Cómo se nota que confías en alguien?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te gustaría aprender este año?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué gesto de amistad recuerdas aún?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué has cambiado de opinión últimamente?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te ayuda después de un mal día?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te hace perder el interés?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿A quién llamas con buenas noticias?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué decisión volverías a tomar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué parte de tu rutina proteges?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te gustaría que entendieran mejor de ti?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Estabilidad",
+                "Aventura"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Escuchar",
+                "Aconsejar"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Tiempo juntos",
+                "Detalles"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Hablarlo ya",
+                "Pensarlo primero"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Raíces",
+                "Viajar ligero"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Planes de dos",
+                "Grupo de amigos"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Carta escrita",
+                "Nota de voz"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Rutina flexible",
+                "Horario fijo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Celebración grande",
+                "Cena íntima"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Ahorrar para viajar",
+                "Invertir en casa"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te cuesta pedir ayuda?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Sueles dar segundas oportunidades?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Disfrutas de comer a solas?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Crees que se puede ser amigo de un ex?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Perdonas con facilidad?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te mudarías por amor?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te cuesta aceptar cumplidos?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Sabes decir que no sin explicarte?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta celebrar tus logros?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Sueles fiarte de tu intuición?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos pediría perdón primero?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos guardaría entradas de conciertos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos cambiaría de carrera?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos recordaría un aniversario?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos daría mejores consejos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos defendería a un desconocido?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos organizaría una mudanza?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se emocionaría con una carta?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos adivinaría un mal día?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos abandonaría todo para viajar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me siento en casa cuando…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Un límite importante para mí es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "De mi familia heredé…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me cuesta reconocer que…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Estoy aprendiendo a…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Agradezco en silencio…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "La última vez que me sentí valiente fue…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi forma de cuidar es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una amistad me enseñó…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi idea del éxito es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué prejuicio tenías antes?",
+            "options": [],
+            "dare": "Escribe un consejo a tu yo de ayer"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te pone de mal humor?",
+            "options": [],
+            "dare": "Inventa tu manual de uso"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué promesa te debes?",
+            "options": [],
+            "dare": "Poned fecha a un sueño propio"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué crítica te ayudó?",
+            "options": [],
+            "dare": "Resume tu año en un titular"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué envidias sanamente?",
+            "options": [],
+            "dare": "Dedica un premio a un amigo"
+        },
+        {
+            "kind": 5,
+            "q": "¿Cuándo finges seguridad?",
+            "options": [],
+            "dare": "Crea tu grito de guerra"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te cuesta soltar?",
+            "options": [],
+            "dare": "Describe tu refugio ideal"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te hace llorar de alegría?",
+            "options": [],
+            "dare": "Elige una canción de victoria"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué error agradeces?",
+            "options": [],
+            "dare": "Escribe una moraleja divertida"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué escondes tras una broma?",
+            "options": [],
+            "dare": "Compartid un lema personal"
+        }
+    ],
+    "3": [
+        {
+            "kind": 0,
+            "q": "¿Qué pensaste cuando empezamos a hablar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué conversación nuestra repetirías?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué crees que tenemos en común?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué plan te gustaría hacer conmigo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué detalle mío te sorprendió?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿En qué somos polos opuestos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué me enseñarías en una tarde?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué canción nos pondrías de fondo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te gustaría preguntarme en persona?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿En qué momento te hice reír sin querer?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Cocinar juntos",
+                "Pedir para compartir"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Paseo nocturno",
+                "Desayuno largo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Viaje en coche",
+                "Escapada en tren"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Playlist compartida",
+                "Álbum de fotos"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Ver estrellas",
+                "Ver amanecer"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Aprender salsa",
+                "Clase de cerámica"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Llamada larga",
+                "Mensajes todo el día"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Picnic",
+                "Terraza"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Plan sorpresa",
+                "Elegir juntos"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Peli con comentarios",
+                "Silencio y manta"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Recuerdas mi primer mensaje?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Me dejarías elegir tu cena?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te imaginas viajando conmigo?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te interesa conocer a mis amigos?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Crees que compartimos humor?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te atreverías a cocinar para mí?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Me mandarías una canción sin contexto?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te he sorprendido para bien?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gustaría repetir nuestro primer encuentro?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Me confiarías tu playlist secreta?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos inventaría un apodo cariñoso?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos propondría otra cita?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos robaría patatas del plato ajeno?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos mandaría buenos días primero?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos prepararía una ruta secreta?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se quedaría hablando hasta las tres?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos elegiría nuestra canción?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos haría la primera foto juntos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos rompería un silencio incómodo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos montaría una escapada sorpresa?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me dio curiosidad de ti…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si fuéramos un dúo seríamos…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me encantaría descubrir contigo…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Creo que me ganarías a…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una tarde contigo tendría…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Nuestro primer viaje empezaría en…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me recuerdas a…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Siento que contigo puedo…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Quiero que sepas que…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una broma que solo entenderíamos sería…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué dudaste antes de contarme?",
+            "options": [],
+            "dare": "Descríbeme en tres emojis"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te intriga de mi pasado?",
+            "options": [],
+            "dare": "Inventa cómo nos conocimos"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué detalle mío recuerdas más?",
+            "options": [],
+            "dare": "Crea una postal para los dos"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te daba corte preguntar?",
+            "options": [],
+            "dare": "Elegid un nombre de equipo"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué suponías mal de mí?",
+            "options": [],
+            "dare": "Ponle título a nuestra historia"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué mensaje mío releíste?",
+            "options": [],
+            "dare": "Dedícame una canción"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué me copiarías?",
+            "options": [],
+            "dare": "Imita mi forma de escribir"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué coincidencia te gustó?",
+            "options": [],
+            "dare": "Diseñad un plan por diez euros"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué crees que aún no noto?",
+            "options": [],
+            "dare": "Hazme un cumplido inesperado"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te gustaría repetir conmigo?",
+            "options": [],
+            "dare": "Escribid media historia cada uno"
+        }
+    ],
+    "4": [
+        {
+            "kind": 0,
+            "q": "¿Cómo sé si estás coqueteando conmigo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué mirada te desarma?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué cumplido te sonrojaría ahora?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué hace irresistible una sonrisa?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te atrae de una voz?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué gesto mío podría distraerte?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Cómo sería una despedida con química?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué indirecta te funciona siempre?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué haría que olvidaras la hora conmigo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué detalle te hace pensar en un beso?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Mirada intensa",
+                "Sonrisa cómplice"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Indirecta clara",
+                "Declaración directa"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Baile lento",
+                "Paseo de la mano"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Beso bajo la lluvia",
+                "Beso al despedirse"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Perfume suave",
+                "Voz al oído"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Flores inesperadas",
+                "Nota escondida"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Conquistar",
+                "Dejarte conquistar"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Cena elegante",
+                "Cita improvisada"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Mensaje atrevido",
+                "Llamada nocturna"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Beso breve",
+                "Abrazo largo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te delata la mirada?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Has ensayado un mensaje para mí?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Darías el primer paso?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gustan los silencios con tensión?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te pone nervioso que te miren a los labios?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te han conquistado con humor?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Coqueteas sin darte cuenta?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta que te digan que gustas?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Has sonreído al ver mi nombre?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te apetecería una cita sin móviles?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos daría el primer beso?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se sonrojaría con una mirada?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos mandaría una indirecta obvia?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos invitaría a bailar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos alargaría la despedida?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos confesaría que hay química?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos perdería el hilo por una sonrisa?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos escribiría después de la cita?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos buscaría una excusa para quedar?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se enamoraría antes?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me parece irresistible cuando…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si te tuviera delante te diría…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una señal de que me gustas es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me derrite escuchar…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "La mejor excusa para acercarme sería…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Mi forma favorita de ligar es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si cruzamos miradas…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "En una cita me distrae…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Un beso de película empieza con…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Lo más atractivo de ti es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 5,
+            "q": "¿Cuál es tu peor frase para ligar?",
+            "options": [],
+            "dare": "Prueba una nueva conmigo"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué me dirías sin vergüenza?",
+            "options": [],
+            "dare": "Escribe una indirecta de cinco palabras"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te hace perder la compostura?",
+            "options": [],
+            "dare": "Dedícame un piropo sin hablar del físico"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué cita imaginaste conmigo?",
+            "options": [],
+            "dare": "Invítame a salir como en otra época"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te cuesta disimular?",
+            "options": [],
+            "dare": "Crea un código para decir me gustas"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te hace mirar dos veces?",
+            "options": [],
+            "dare": "Describid la misma cita por separado"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te da mariposas?",
+            "options": [],
+            "dare": "Escribe un final de comedia romántica"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te atreverías a decir al oído?",
+            "options": [],
+            "dare": "Manda una pista con una canción"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te atrae y no esperaba?",
+            "options": [],
+            "dare": "Descríbeme como un cóctel"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué señal esperas de mí?",
+            "options": [],
+            "dare": "Inventad una contraseña para otra cita"
+        }
+    ],
+    "5": [
+        {
+            "kind": 0,
+            "q": "¿Qué fantasía romántica te gustaría cumplir?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué tipo de caricia te gusta pedir?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué convierte un beso en inolvidable?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te hace sentir deseado de verdad?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué ambiente te ayuda a soltar el control?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Cómo te gusta que te pregunten si quieres seguir?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué te gustaría explorar con mucha confianza?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué momento de una noche juntos imaginarías a cámara lenta?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué despierta tu deseo sin contacto?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 0,
+            "q": "¿Qué necesitas después de un momento íntimo?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Besos lentos",
+                "Besos apasionados"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Tomar la iniciativa",
+                "Seguir el ritmo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Dormir abrazados",
+                "Tener espacio"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Luz de velas",
+                "Penumbra"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Susurros",
+                "Miradas largas"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Masaje en la espalda",
+                "Caricias en el pelo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Anticipación",
+                "Espontaneidad"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Escapada a solas",
+                "Noche en casa"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Música suave",
+                "Silencio íntimo"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 1,
+            "q": "¿Qué prefieres?",
+            "options": [
+                "Confesar un deseo",
+                "Recibir una confesión"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta hablar de tus deseos antes de una cita?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te atrae que alguien sea muy directo?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gustaría una noche de preguntas al oído?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta prolongar el momento antes de besar?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te resulta fácil pedir una pausa?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Una voz puede encender tu imaginación?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta intercambiar mensajes sugerentes?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te atreverías a contar una fantasía en persona?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te seduce un baile en privado?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 2,
+            "q": "¿Te gusta que te pregunten cómo prefieres un beso?",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos propondría apagar las luces?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos iniciaría una charla sobre deseos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos prepararía un baño de espuma?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos elegiría música para una noche íntima?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos se atrevería a pedir otro beso?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos haría una confesión a medianoche?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos reservaría una habitación con vistas?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos preferiría quedarse en la cama hasta tarde?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos propondría un masaje?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 3,
+            "q": "¿Quién de los dos describiría mejor la tensión entre los dos?",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me cuesta resistirme cuando…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Para sentir deseo necesito…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una noche a solas contigo empezaría con…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Me gustaría que me preguntaras si…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Una caricia perfecta sería…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "El lugar más inesperado para un beso sería…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "En la intimidad agradezco…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Lo que más me tienta imaginar es…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Cuando quiero bajar el ritmo digo…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 4,
+            "q": "Si nos quedáramos hasta el amanecer…",
+            "options": [],
+            "dare": null
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué deseo te da pudor pedir?",
+            "options": [],
+            "dare": "Escribe una invitación sugerente sin decir dónde"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué escena romántica te inspira?",
+            "options": [],
+            "dare": "Crea el título de nuestra noche"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te gustaría que supiera sobre tus besos?",
+            "options": [],
+            "dare": "Describe un beso con tres adjetivos"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué detalle te enciende la imaginación?",
+            "options": [],
+            "dare": "Inventad un mensaje en clave"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te atreverías a proponerme?",
+            "options": [],
+            "dare": "Haz una propuesta que termine en pregunta"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te hace suspirar?",
+            "options": [],
+            "dare": "Escribe un susurro de seis palabras"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te resulta más seductor de mí?",
+            "options": [],
+            "dare": "Crea una metáfora sobre la atracción"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te gustaría descubrir sin prisa?",
+            "options": [],
+            "dare": "Imaginad una cita sin mirar el reloj"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué fantasía guardarías para más adelante?",
+            "options": [],
+            "dare": "Describe el escenario sin revelar la trama"
+        },
+        {
+            "kind": 5,
+            "q": "¿Qué te gustaría oír después de un beso?",
+            "options": [],
+            "dare": "Escribid el último diálogo de la noche"
+        }
+    ]
+}

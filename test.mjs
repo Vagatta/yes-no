@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 const player=()=>{
  let cookie=''
  return async(action,data={})=>{
-  const res=await fetch('http://127.0.0.1:8091/api.php',{method:'POST',headers:{cookie,'Content-Type':'application/json'},body:JSON.stringify({action,...data})})
+  const res=await fetch(process.env.TEST_API||'http://127.0.0.1:8091/api.php',{method:'POST',headers:{cookie,'Content-Type':'application/json'},body:JSON.stringify({action,...data})})
   cookie=res.headers.get('set-cookie')?.split(';')[0]||cookie
   assert.equal(res.status,200)
   return res.json()
@@ -20,5 +20,7 @@ assert.deepEqual((await b('answer',{...turn,value:'hola'})).answers,['secreto','
 const next=await a('draw',{...turn,level:5,mode:'Libre'})
 assert.equal(next.level,5)
 assert.equal((await b('draw',turn)).id,next.id)
-assert.equal((await a('end',{code})).count,1)
+await Promise.all([a,b].map(p=>p('answer',{code,id:next.id,value:'Sí'})))
+assert.deepEqual((await a('poll',{code})).answers,['Sí','Sí'])
+assert.equal((await a('end',{code})).count,2)
 console.log('OK')
