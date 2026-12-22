@@ -100,7 +100,7 @@ module.exports = async function game(req,res) {
     if (!(process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL) ||
         !(process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN))
       throw new GameError('Falta conectar Upstash Redis en Vercel.')
-    const { redis } = require('../lib/redis.ts')
+    const { redis } = require('../lib/client.js')
     for (let i=0;i<4;i++) {
       const raw = create ? null : await redis.get(id)
       if (!create && !raw) throw new GameError('Sala no encontrada o caducada.')
@@ -113,6 +113,7 @@ module.exports = async function game(req,res) {
     throw new GameError('La sala ha cambiado. Inténtalo otra vez.')
   } catch (error) {
     if (error instanceof GameError) return res.json({error:error.message})
+    console.error('Room storage:',error.name,error.code)
     return res.status(503).json({error:'No se pudo acceder a Redis. Reintenta en unos segundos.'})
   }
 }
